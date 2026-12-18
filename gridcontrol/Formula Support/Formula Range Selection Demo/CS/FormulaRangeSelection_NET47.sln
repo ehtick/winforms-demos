@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FormulaRangeSelection_NET47", "FormulaRangeSelection_NET47.csproj", "{d3c945d3-b508-45a4-ae66-b7774b81b42b}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{d3c945d3-b508-45a4-ae66-b7774b81b42b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d3c945d3-b508-45a4-ae66-b7774b81b42b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d3c945d3-b508-45a4-ae66-b7774b81b42b}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{d3c945d3-b508-45a4-ae66-b7774b81b42b}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

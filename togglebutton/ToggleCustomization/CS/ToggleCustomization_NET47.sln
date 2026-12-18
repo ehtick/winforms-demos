@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToggleCustomization_NET47", "ToggleCustomization_NET47.csproj", "{b110355f-0ba1-4cc6-b03d-5fe4b0a241ad}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{b110355f-0ba1-4cc6-b03d-5fe4b0a241ad}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b110355f-0ba1-4cc6-b03d-5fe4b0a241ad}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b110355f-0ba1-4cc6-b03d-5fe4b0a241ad}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{b110355f-0ba1-4cc6-b03d-5fe4b0a241ad}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

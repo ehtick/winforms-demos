@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardLayout Example_NET47", "CardLayout Example_NET47.csproj", "{6dbeca04-7fd1-4fef-99bc-c1cf1e2a17dd}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6dbeca04-7fd1-4fef-99bc-c1cf1e2a17dd}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6dbeca04-7fd1-4fef-99bc-c1cf1e2a17dd}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6dbeca04-7fd1-4fef-99bc-c1cf1e2a17dd}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6dbeca04-7fd1-4fef-99bc-c1cf1e2a17dd}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

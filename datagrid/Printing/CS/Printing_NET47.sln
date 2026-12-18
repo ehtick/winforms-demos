@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Printing_NET47", "Printing_NET47.csproj", "{3f58ec74-0d3a-42b2-bc41-d1d30201a8c5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3f58ec74-0d3a-42b2-bc41-d1d30201a8c5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3f58ec74-0d3a-42b2-bc41-d1d30201a8c5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3f58ec74-0d3a-42b2-bc41-d1d30201a8c5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3f58ec74-0d3a-42b2-bc41-d1d30201a8c5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

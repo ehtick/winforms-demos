@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Barcode_NET47", "Barcode_NET47.csproj", "{ef9d9f5c-2b76-443b-8a68-7bf4c53c6d3a}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ef9d9f5c-2b76-443b-8a68-7bf4c53c6d3a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ef9d9f5c-2b76-443b-8a68-7bf4c53c6d3a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ef9d9f5c-2b76-443b-8a68-7bf4c53c6d3a}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ef9d9f5c-2b76-443b-8a68-7bf4c53c6d3a}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

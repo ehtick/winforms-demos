@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TouchStyleRibbon_NET47", "TouchStyleRibbon_NET47.csproj", "{df91e9b6-b16d-47b6-99e8-61abe08a4c18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{df91e9b6-b16d-47b6-99e8-61abe08a4c18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{df91e9b6-b16d-47b6-99e8-61abe08a4c18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{df91e9b6-b16d-47b6-99e8-61abe08a4c18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{df91e9b6-b16d-47b6-99e8-61abe08a4c18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecordRangeSelection_NET47", "RecordRangeSelection_NET47.csproj", "{0cde0397-d402-4d80-9f11-cb037c7895ba}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0cde0397-d402-4d80-9f11-cb037c7895ba}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0cde0397-d402-4d80-9f11-cb037c7895ba}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0cde0397-d402-4d80-9f11-cb037c7895ba}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0cde0397-d402-4d80-9f11-cb037c7895ba}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

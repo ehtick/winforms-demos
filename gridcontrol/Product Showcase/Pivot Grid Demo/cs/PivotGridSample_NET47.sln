@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PivotGridSample_NET47", "PivotGridSample_NET47.csproj", "{11dfeacf-bdf8-44b3-819d-ecd0c501f637}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11dfeacf-bdf8-44b3-819d-ecd0c501f637}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11dfeacf-bdf8-44b3-819d-ecd0c501f637}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11dfeacf-bdf8-44b3-819d-ecd0c501f637}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11dfeacf-bdf8-44b3-819d-ecd0c501f637}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

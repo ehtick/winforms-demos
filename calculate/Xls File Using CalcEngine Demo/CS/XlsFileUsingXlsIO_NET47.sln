@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XlsFileUsingXlsIO_NET47", "XlsFileUsingXlsIO_NET47.csproj", "{fb7738c6-7407-4f5f-8267-12f48acd5feb}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{fb7738c6-7407-4f5f-8267-12f48acd5feb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{fb7738c6-7407-4f5f-8267-12f48acd5feb}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{fb7738c6-7407-4f5f-8267-12f48acd5feb}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{fb7738c6-7407-4f5f-8267-12f48acd5feb}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

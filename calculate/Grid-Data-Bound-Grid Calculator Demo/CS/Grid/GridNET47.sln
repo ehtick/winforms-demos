@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GridNET47", "GridNET47.csproj", "{e8d25faf-6718-4033-bc07-1c86006ce258}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e8d25faf-6718-4033-bc07-1c86006ce258}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e8d25faf-6718-4033-bc07-1c86006ce258}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e8d25faf-6718-4033-bc07-1c86006ce258}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{e8d25faf-6718-4033-bc07-1c86006ce258}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

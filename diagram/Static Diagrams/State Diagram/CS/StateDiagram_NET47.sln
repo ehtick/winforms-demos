@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StateDiagram_NET47", "StateDiagram_NET47.csproj", "{baafaa71-b406-424a-a137-23e3975c76d8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{baafaa71-b406-424a-a137-23e3975c76d8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{baafaa71-b406-424a-a137-23e3975c76d8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{baafaa71-b406-424a-a137-23e3975c76d8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{baafaa71-b406-424a-a137-23e3975c76d8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

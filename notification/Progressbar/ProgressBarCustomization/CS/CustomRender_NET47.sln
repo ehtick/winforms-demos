@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomRender_NET47", "CustomRender_NET47.csproj", "{04c002f2-88f1-43ab-8582-0965b9c5a66f}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04c002f2-88f1-43ab-8582-0965b9c5a66f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04c002f2-88f1-43ab-8582-0965b9c5a66f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04c002f2-88f1-43ab-8582-0965b9c5a66f}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04c002f2-88f1-43ab-8582-0965b9c5a66f}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

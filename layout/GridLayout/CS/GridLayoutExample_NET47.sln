@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GridLayoutExample_NET47", "GridLayoutExample_NET47.csproj", "{9270e08f-1cdc-4029-9a53-2b9ffec5d964}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9270e08f-1cdc-4029-9a53-2b9ffec5d964}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9270e08f-1cdc-4029-9a53-2b9ffec5d964}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9270e08f-1cdc-4029-9a53-2b9ffec5d964}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9270e08f-1cdc-4029-9a53-2b9ffec5d964}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

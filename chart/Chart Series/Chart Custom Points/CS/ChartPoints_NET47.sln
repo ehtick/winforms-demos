@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChartPoints_NET47", "ChartPoints_NET47.csproj", "{aac2f7d8-b097-43c4-9604-9c226db01628}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{aac2f7d8-b097-43c4-9604-9c226db01628}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{aac2f7d8-b097-43c4-9604-9c226db01628}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{aac2f7d8-b097-43c4-9604-9c226db01628}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{aac2f7d8-b097-43c4-9604-9c226db01628}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

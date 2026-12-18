@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisualStyleDemo_NET47", "VisualStyleDemo_NET47.csproj", "{2a098664-3fb3-4104-8d6c-b2f7ff81a38e}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2a098664-3fb3-4104-8d6c-b2f7ff81a38e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2a098664-3fb3-4104-8d6c-b2f7ff81a38e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2a098664-3fb3-4104-8d6c-b2f7ff81a38e}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2a098664-3fb3-4104-8d6c-b2f7ff81a38e}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

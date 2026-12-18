@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GroupBar_NET47", "GroupBar_NET47.csproj", "{be70f76f-e7a2-4186-8211-d44566978a37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{be70f76f-e7a2-4186-8211-d44566978a37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{be70f76f-e7a2-4186-8211-d44566978a37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{be70f76f-e7a2-4186-8211-d44566978a37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{be70f76f-e7a2-4186-8211-d44566978a37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

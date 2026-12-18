@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ribbon2013 Styles_NET47", "Ribbon2013 Styles_NET47.csproj", "{e293e69f-0b4c-4006-b3a3-a5db0d3fe3fc}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e293e69f-0b4c-4006-b3a3-a5db0d3fe3fc}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e293e69f-0b4c-4006-b3a3-a5db0d3fe3fc}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e293e69f-0b4c-4006-b3a3-a5db0d3fe3fc}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{e293e69f-0b4c-4006-b3a3-a5db0d3fe3fc}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Workbook_NET47", "Workbook_NET47.csproj", "{747fe1f1-1a3c-453b-8800-ac5fd5b460fc}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{747fe1f1-1a3c-453b-8800-ac5fd5b460fc}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{747fe1f1-1a3c-453b-8800-ac5fd5b460fc}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{747fe1f1-1a3c-453b-8800-ac5fd5b460fc}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{747fe1f1-1a3c-453b-8800-ac5fd5b460fc}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DifferentNestedChilds_NET47", "DifferentNestedChilds_NET47.csproj", "{d81ade1e-06ad-4780-b3be-0bf55db48fd5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{d81ade1e-06ad-4780-b3be-0bf55db48fd5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d81ade1e-06ad-4780-b3be-0bf55db48fd5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d81ade1e-06ad-4780-b3be-0bf55db48fd5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{d81ade1e-06ad-4780-b3be-0bf55db48fd5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
