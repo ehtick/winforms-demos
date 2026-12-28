@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ErrorProvider_NET47", "ErrorProvider_NET47.csproj", "{c94503dd-f2d3-4877-a08a-23b06dbdc262}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c94503dd-f2d3-4877-a08a-23b06dbdc262}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c94503dd-f2d3-4877-a08a-23b06dbdc262}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c94503dd-f2d3-4877-a08a-23b06dbdc262}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{c94503dd-f2d3-4877-a08a-23b06dbdc262}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

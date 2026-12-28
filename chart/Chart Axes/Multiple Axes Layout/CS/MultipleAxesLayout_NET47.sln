@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultipleAxesLayout_NET47", "MultipleAxesLayout_NET47.csproj", "{ae321c52-2bef-4a84-9772-b85a68d91669}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ae321c52-2bef-4a84-9772-b85a68d91669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ae321c52-2bef-4a84-9772-b85a68d91669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ae321c52-2bef-4a84-9772-b85a68d91669}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ae321c52-2bef-4a84-9772-b85a68d91669}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

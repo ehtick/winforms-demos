@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataGridCalculator_NET47", "DataGridCalculator_NET47.csproj", "{e81642b6-bc3b-4bd3-a848-eb7d85dce8d0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e81642b6-bc3b-4bd3-a848-eb7d85dce8d0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e81642b6-bc3b-4bd3-a848-eb7d85dce8d0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e81642b6-bc3b-4bd3-a848-eb7d85dce8d0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{e81642b6-bc3b-4bd3-a848-eb7d85dce8d0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

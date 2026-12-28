@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChartAxisLabelTooltip_NET47", "ChartAxisLabelTooltip_NET47.csproj", "{bc01a8eb-c523-412c-9d37-fdf3629f7c2c}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{bc01a8eb-c523-412c-9d37-fdf3629f7c2c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bc01a8eb-c523-412c-9d37-fdf3629f7c2c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bc01a8eb-c523-412c-9d37-fdf3629f7c2c}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{bc01a8eb-c523-412c-9d37-fdf3629f7c2c}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

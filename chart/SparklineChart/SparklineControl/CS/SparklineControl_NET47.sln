@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SparklineControl_NET47", "SparklineControl_NET47.csproj", "{ab8f2d14-4499-4a42-9c15-1e7918421ffd}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ab8f2d14-4499-4a42-9c15-1e7918421ffd}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ab8f2d14-4499-4a42-9c15-1e7918421ffd}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ab8f2d14-4499-4a42-9c15-1e7918421ffd}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ab8f2d14-4499-4a42-9c15-1e7918421ffd}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomGrid_NET47", "ZoomGrid_NET47.csproj", "{614fccf7-57d5-42f7-9a3c-dc62bf358e6c}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{614fccf7-57d5-42f7-9a3c-dc62bf358e6c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{614fccf7-57d5-42f7-9a3c-dc62bf358e6c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{614fccf7-57d5-42f7-9a3c-dc62bf358e6c}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{614fccf7-57d5-42f7-9a3c-dc62bf358e6c}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

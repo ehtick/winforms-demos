@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChartBorder_NET47", "ChartBorder_NET47.csproj", "{c957cbd4-6ae7-4265-8d3f-e93e85834fd7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c957cbd4-6ae7-4265-8d3f-e93e85834fd7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c957cbd4-6ae7-4265-8d3f-e93e85834fd7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c957cbd4-6ae7-4265-8d3f-e93e85834fd7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{c957cbd4-6ae7-4265-8d3f-e93e85834fd7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

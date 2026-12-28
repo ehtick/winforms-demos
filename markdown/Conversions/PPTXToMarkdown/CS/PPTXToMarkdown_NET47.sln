@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PPTXToMarkdown_NET47", "PPTXToMarkdown_NET47.csproj", "{cdae034e-8137-499b-b079-c379f3e07b32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{cdae034e-8137-499b-b079-c379f3e07b32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cdae034e-8137-499b-b079-c379f3e07b32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cdae034e-8137-499b-b079-c379f3e07b32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{cdae034e-8137-499b-b079-c379f3e07b32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

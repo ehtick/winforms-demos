@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Expander_NET47", "Expander_NET47.csproj", "{cf7bf155-9297-4c24-ab23-5e0f2673ccea}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{cf7bf155-9297-4c24-ab23-5e0f2673ccea}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cf7bf155-9297-4c24-ab23-5e0f2673ccea}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cf7bf155-9297-4c24-ab23-5e0f2673ccea}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{cf7bf155-9297-4c24-ab23-5e0f2673ccea}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

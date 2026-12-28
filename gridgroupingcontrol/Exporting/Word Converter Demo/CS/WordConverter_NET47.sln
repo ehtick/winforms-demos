@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordConverter_NET47", "WordConverter_NET47.csproj", "{4bd75e2a-2321-45f2-9aca-8753fd786494}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4bd75e2a-2321-45f2-9aca-8753fd786494}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4bd75e2a-2321-45f2-9aca-8753fd786494}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4bd75e2a-2321-45f2-9aca-8753fd786494}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4bd75e2a-2321-45f2-9aca-8753fd786494}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

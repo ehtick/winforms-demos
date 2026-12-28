@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HTMLUIExplorer_NET47", "HTMLUIExplorer_NET47.csproj", "{b396ad0e-92db-465f-acc5-410ab2e4e3c6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{b396ad0e-92db-465f-acc5-410ab2e4e3c6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b396ad0e-92db-465f-acc5-410ab2e4e3c6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b396ad0e-92db-465f-acc5-410ab2e4e3c6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{b396ad0e-92db-465f-acc5-410ab2e4e3c6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

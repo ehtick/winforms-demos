@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealTimeUpdates_NET47", "RealTimeUpdates_NET47.csproj", "{089f66f7-632c-40ef-9a89-f9c3f87c02b9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{089f66f7-632c-40ef-9a89-f9c3f87c02b9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{089f66f7-632c-40ef-9a89-f9c3f87c02b9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{089f66f7-632c-40ef-9a89-f9c3f87c02b9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{089f66f7-632c-40ef-9a89-f9c3f87c02b9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

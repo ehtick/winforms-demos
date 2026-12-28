@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HTMLUIElementCSS_NET47", "HTMLUIElementCSS_NET47.csproj", "{da2ae18a-cc61-4219-9b9f-493395da44eb}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{da2ae18a-cc61-4219-9b9f-493395da44eb}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{da2ae18a-cc61-4219-9b9f-493395da44eb}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{da2ae18a-cc61-4219-9b9f-493395da44eb}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{da2ae18a-cc61-4219-9b9f-493395da44eb}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

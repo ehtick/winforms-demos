@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChartLabelHierarchy_NET47", "ChartLabelHierarchy_NET47.csproj", "{0d211a1c-3854-49f9-8465-53383a4b18f6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0d211a1c-3854-49f9-8465-53383a4b18f6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0d211a1c-3854-49f9-8465-53383a4b18f6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0d211a1c-3854-49f9-8465-53383a4b18f6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0d211a1c-3854-49f9-8465-53383a4b18f6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

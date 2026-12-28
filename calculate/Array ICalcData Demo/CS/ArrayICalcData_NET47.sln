@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayICalcData_NET47", "ArrayICalcData_NET47.csproj", "{479423b0-1871-4143-8de8-d41facb142d1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{479423b0-1871-4143-8de8-d41facb142d1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{479423b0-1871-4143-8de8-d41facb142d1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{479423b0-1871-4143-8de8-d41facb142d1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{479423b0-1871-4143-8de8-d41facb142d1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

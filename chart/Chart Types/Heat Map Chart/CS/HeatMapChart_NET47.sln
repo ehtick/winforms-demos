@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeatMapChart_NET47", "HeatMapChart_NET47.csproj", "{cfe36de2-53bb-4863-a20d-9e43e0d5ea61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{cfe36de2-53bb-4863-a20d-9e43e0d5ea61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cfe36de2-53bb-4863-a20d-9e43e0d5ea61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cfe36de2-53bb-4863-a20d-9e43e0d5ea61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{cfe36de2-53bb-4863-a20d-9e43e0d5ea61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

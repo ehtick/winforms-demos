@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelLikeFreezePanes_NET47", "ExcelLikeFreezePanes_NET47.csproj", "{bd24f6d1-fd0a-4663-bff8-30dfc6797141}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{bd24f6d1-fd0a-4663-bff8-30dfc6797141}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{bd24f6d1-fd0a-4663-bff8-30dfc6797141}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{bd24f6d1-fd0a-4663-bff8-30dfc6797141}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{bd24f6d1-fd0a-4663-bff8-30dfc6797141}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
